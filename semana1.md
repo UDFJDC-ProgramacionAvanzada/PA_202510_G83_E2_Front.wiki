@@ -1,26 +1,40 @@
-[Propuesta -ManuelGuerrero](https://www.canva.com/design/DAGh11uDuGI/AhOrEmyqjg_zeHS39T0etQ/view?utm_content=DAGh11uDuGI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h29dc062cff)
+# Propuestas del Proyecto
 
-[Propuesta_Jener_Veloza](https://www.canva.com/design/DAGh1oTB9_k/fPBm934OeuCf-0mCuYe44g/view?utm_content=DAGh1oTB9_k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hedfb49e3a3)
+A continuación, se presentan las propuestas individuales y grupales del equipo de desarrollo:
 
-[Propuesta Grupal](https://youtu.be/2L-_m9cToSY?si=f35T5WtCYc4iVoK9)
+- [Propuesta de Manuel Guerrero](https://www.canva.com/design/DAGh11uDuGI/AhOrEmyqjg_zeHS39T0etQ/view?utm_content=DAGh11uDuGI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h29dc062cff)
+- [Propuesta de Jener Veloza](https://www.canva.com/design/DAGh1oTB9_k/fPBm934OeuCf-0mCuYe44g/view?utm_content=DAGh1oTB9_k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hedfb49e3a3)
+- [Propuesta Grupal](https://youtu.be/2L-_m9cToSY?si=f35T5WtCYc4iVoK9)
+- [Propuesta de Bettsy Garcés](https://www.canva.com/design/DAGh2D789YQ/SlGGbOXeGa06DKeBS0KlLg/edit?utm_content=DAGh2D789YQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Propuesta de Benjamin Piratova](https://www.canva.com/design/DAGhmgLzz1w/lM5aQ_H60oIPBL3kY0CJhQ/view?utm_content=DAGhmgLzz1w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8f592f0173)
 
-[Propuesta_Bettsy_Garces](https://www.canva.com/design/DAGh2D789YQ/SlGGbOXeGa06DKeBS0KlLg/edit?utm_content=DAGh2D789YQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+---
 
-[Propuesta Benjamin Piratova](https://www.canva.com/design/DAGhmgLzz1w/lM5aQ_H60oIPBL3kY0CJhQ/view?utm_content=DAGhmgLzz1w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8f592f0173)
+## Información del Proyecto
 
-**Lider:** Bettsy Liliana Garces Buritica  
+**Lider del Proyecto:** Bettsy Liliana Garces Buritica  
 **Nombre de la Aplicación:** A La Orden  
-**Reglas de funcionamiento:**  
-- **Planeación:** Oportuna de espacios de trabajo conjuntos y fechas de entrega, con el fin de llegar a las metas establecidas a tiempo y con una buena calidad de trabajo.  
-- **Puntualidad:** Respeto por los horarios y compromisos previamente establecidos.  
-- **Comunicación:** Mantener una comunicación clara y constante acerca de los procesos, dudas, eventualidades e inconformidades, generando una retroalimentación constante y constructiva.  
-- **Colaboración:** Generar un espacio de aprendizaje conjunto, donde se le enseñe y se aprenda del otro.  
-- **Priorización de tareas:** Gestionar el tiempo encargándose primordialmente de tareas que lo requieran.  
-- **Gestión de dependencias y riesgos:** Velar por el progreso conjunto, entendiendo la conexión de los trabajos y procurando un rápido y efectivo progreso.  
 
-| Apellido            | Nombre               | Código Estudiante | Usuario GitHub |
-|---------------------|----------------------|------------------|----------------|
-| Garces Buritica     | Bettsy Liliana       | 20231020222      | Bettsy GarBur  |
-| Guerrero Cuéllar    | Manuel Ricardo       | 20231020078      | Luppus-root    |
-| Veloza Monroy       | Jener Esteban        | 20241020056      | JenerV         |
-| Piratova Quijano    | Benjamin Andres      | 20231020225      | Benjamin-Pi    |
+---
+
+## Reglas de Funcionamiento
+
+Para garantizar el éxito del proyecto, se han establecido las siguientes reglas de funcionamiento:
+
+- **Planeación:** Organización oportuna de espacios de trabajo colaborativos y fechas de entrega, asegurando el cumplimiento de metas con calidad y eficiencia.
+- **Puntualidad:** Respeto por los horarios y compromisos establecidos.
+- **Comunicación:** Mantener una comunicación clara, constante y efectiva sobre procesos, dudas, eventualidades e inconformidades, fomentando la retroalimentación constructiva.
+- **Colaboración:** Fomentar un ambiente de aprendizaje mutuo, donde cada miembro contribuya y aprenda de los demás.
+- **Priorización de Tareas:** Gestionar el tiempo de manera efectiva, enfocándose en las tareas más críticas.
+- **Gestión de Dependencias y Riesgos:** Monitorear el progreso del equipo, comprendiendo la interconexión de las tareas y asegurando un avance rápido y eficaz.
+
+---
+
+## Equipo de Desarrollo
+
+| Apellido            | Nombre               | Código Estudiante | Usuario GitHub     |
+|---------------------|----------------------|------------------|--------------------|
+| Garces Buritica     | Bettsy Liliana       | 20231020222      | [Bettsy GarBur](https://github.com/BettsyGarBur)  |
+| Guerrero Cuéllar    | Manuel Ricardo       | 20231020078      | [Luppus-root](https://github.com/Luppus-root)      |
+| Veloza Monroy       | Jener Esteban        | 20241020056      | [JenerV](https://github.com/JenerV)               |
+| Piratova Quijano    | Benjamin Andres      | 20231020225      | [Benjamin-Pi](https://github.com/Benjamin-Pi)     |
