@@ -8,6 +8,8 @@
 
 [Propuesta Benjamin Piratova](https://www.canva.com/design/DAGhmgLzz1w/lM5aQ_H60oIPBL3kY0CJhQ/view?utm_content=DAGhmgLzz1w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8f592f0173)
 
+
+
 | Apellido            | Nombre               | Código Estudiante | Usuario GitHub |
 |---------------------|----------------------|------------------|----------------|
 | Garces Buritica     | Bettsy Liliana       | 20231020222      | Bettsy GarBur  |
