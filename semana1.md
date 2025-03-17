@@ -8,7 +8,15 @@
 
 [Propuesta Benjamin Piratova](https://www.canva.com/design/DAGhmgLzz1w/lM5aQ_H60oIPBL3kY0CJhQ/view?utm_content=DAGhmgLzz1w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8f592f0173)
 
-
+**Lider:** Bettsy Liliana Garces Buritica  
+**Nombre de la Aplicación:** A La Orden  
+**Reglas de funcionamiento:**  
+- **Planeación:** Oportuna de espacios de trabajo conjuntos y fechas de entrega, con el fin de llegar a las metas establecidas a tiempo y con una buena calidad de trabajo.  
+- **Puntualidad:** Respeto por los horarios y compromisos previamente establecidos.  
+- **Comunicación:** Mantener una comunicación clara y constante acerca de los procesos, dudas, eventualidades e inconformidades, generando una retroalimentación constante y constructiva.  
+- **Colaboración:** Generar un espacio de aprendizaje conjunto, donde se le enseñe y se aprenda del otro.  
+- **Priorización de tareas:** Gestionar el tiempo encargándose primordialmente de tareas que lo requieran.  
+- **Gestión de dependencias y riesgos:** Velar por el progreso conjunto, entendiendo la conexión de los trabajos y procurando un rápido y efectivo progreso.  
 
 | Apellido            | Nombre               | Código Estudiante | Usuario GitHub |
 |---------------------|----------------------|------------------|----------------|
