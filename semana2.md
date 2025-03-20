@@ -1,24 +1,22 @@
-## Historias de usuario 
-
-| ID    | Nombre       | Resumen   | Detalla             | Revisa             |
-|-------|--------------|-----------|---------------------|--------------------|
-| HD01  |              |           | Bettsy Garces       | Manuel Guerrero    |
-| HD02  |              |           | Bettsy Garces       | Jener Veloza       |
-| HD03  |              |           | Bettsy Garces       | Manuel Guerrero    |
-| HD04  |              |           | Bettsy Garces       | Benjamin Piratova  |
-| HD05  |              |           | Bettsy Garces       | Jener Veloza       |
-| HD06  |              |           | Benjamin Piratova   | Bettsy Garces      |
-| HD07  |              |           | Benjamin Piratova   | Jener Veloza       |
-| HD08  |              |           | Benjamin Piratova   | Manuel Guerrero    |
-| HD09  |              |           | Benjamin Piratova   | Bettsy Garces      |
-| HD10  |              |           | Benjamin Piratova   | Jener Veloza       |
-| HD11  |              |           | Jener Veloza        | Benjamin Piratova  |
-| HD12  |              |           | Jener Veloza        | Manuel Guerrero    |
-| HD13  |              |           | Jener Veloza        | Bettsy Garces      |
-| HD14  |              |           | Jener Veloza        | Benjamin Piratova  |
-| HD15  |              |           | Jener Veloza        | Manuel Guerrero    |
-| HD16  |              |           | Manuel Guerrero     | Benjamin Piratova  |
-| HD17  |              |           | Manuel Guerrero     | Jener Veloza       |
-| HD18  |              |           | Manuel Guerrero     | Bettsy Garces      |
-| HD19  |              |           | Manuel Guerrero     | Benjamin Piratova  |
-| HD20  |              |           | Manuel Guerrero     | Bettsy Garces      |
+| ID   | Nombre                                                                 | Resumen                                                                                                      | Detalla         | Revisa          |
+|------|------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|-----------------|-----------------|
+| HU01 | Buscar proveedores por categoría                                       | Como usuario quiero buscar proveedores de servicio según la categoría en la que trabajan para encontrar fácilmente a la persona adecuada. | Bettsy Garces   | Manuel Guerrero |
+| HU02 | Ver perfiles detallados de proveedores                                 | Como usuario quiero ver perfiles detallados de los proveedores para conocer su experiencia y decidir a quién contactar. | Benjamin Piratova | Jener Veloza   |
+| HU03 | Filtrar proveedores por ubicación                                      | Como usuario quiero filtrar proveedores por ubicación para encontrar personas cercanas a mí.                  | Bettsy Garces   | Manuel Guerrero |
+| HU04 | Ver calificaciones y comentarios en perfiles de proveedores             | Como usuario quiero ver la calificación y comentarios de otros usuarios en los perfiles de los proveedores para elegir con mayor confianza. | Benjamin Piratova | Jener Veloza   |
+| HU05 | Guardar perfiles de proveedores en favoritos                           | Como usuario quiero poder guardar perfiles de proveedores en una lista de favoritos para contactarlos en otro momento. | Bettsy Garces   | Manuel Guerrero |
+| HU06 | Ver datos de contacto en perfiles de proveedores                       | Como usuario quiero ver los datos de contacto de los proveedores en su perfil para comunicarme con ellos directamente. | Benjamin Piratova | Jener Veloza   |
+| HU07 | Buscar proveedores mediante palabras clave                             | Como usuario quiero poder buscar proveedores mediante palabras clave para encontrar personas con habilidades específicas. | Bettsy Garces   | Manuel Guerrero |
+| HU08 | Ver imágenes de trabajos en perfiles de proveedores                    | Como usuario quiero que los perfiles de los proveedores muestren imágenes de su trabajo para evaluar su calidad antes de contactarlos. | Benjamin Piratova | Jener Veloza   |
+| HU09 | Reportar perfiles falsos o con información incorrecta                  | Como usuario quiero poder reportar perfiles falsos o con información incorrecta para mantener la confiabilidad de la plataforma. | Bettsy Garces   | Manuel Guerrero |
+| HU10 | Recibir sugerencias de categorías populares                            | Como usuario quiero recibir sugerencias de categorías populares para descubrir servicios que podrían serme útiles. | Benjamin Piratova | Jener Veloza   |
+| HU11 | Crear un perfil profesional                                            | Como proveedor de servicio quiero crear un perfil profesional donde pueda describir mis habilidades y experiencia para atraer clientes. | Bettsy Garces   | Manuel Guerrero |
+| HU12 | Agregar información de contacto en el perfil                           | Como proveedor de servicio quiero poder agregar mi información de contacto en mi perfil para que los clientes me localicen fácilmente. | Benjamin Piratova | Jener Veloza   |
+| HU13 | Visibilidad del perfil en la categoría correspondiente                 | Como proveedor de servicio quiero que mi perfil sea visible en la categoría correspondiente a mi servicio para que los clientes me encuentren más fácilmente. | Bettsy Garces   | Manuel Guerrero |
+| HU14 | Subir fotos de trabajos anteriores                                     | Como proveedor de servicio quiero poder subir fotos de mis trabajos anteriores para mostrar mi calidad y experiencia. | Benjamin Piratova | Jener Veloza   |
+| HU15 | Recibir calificaciones y reseñas de usuarios                           | Como proveedor de servicio quiero recibir calificaciones y reseñas de los usuarios para mejorar mi reputación en la plataforma. | Bettsy Garces   | Manuel Guerrero |
+| HU16 | Editar el perfil en cualquier momento                                 | Como proveedor de servicio quiero poder editar mi perfil en cualquier momento para mantener mi información siempre actualizada. | Benjamin Piratova | Jener Veloza   |
+| HU17 | Indicar disponibilidad en el perfil                                    | Como proveedor de servicio quiero poder indicar mi disponibilidad en mi perfil para que los clientes sepan cuándo pueden contactarme. | Bettsy Garces   | Manuel Guerrero |
+| HU18 | Agregar palabras clave al perfil                                       | Como proveedor de servicio quiero que mi perfil tenga palabras clave relacionadas con mis servicios para que los clientes puedan encontrarme con búsquedas específicas. | Benjamin Piratova | Jener Veloza   |
+| HU19 | Desactivar temporalmente el perfil                                     | Como proveedor de servicio quiero poder desactivar temporalmente mi perfil si no estoy disponible para evitar recibir contactos en esos momentos. | Bettsy Garces   | Manuel Guerrero |
+| HU20 | Ver estadísticas de visualizaciones del perfil                         | Como proveedor de servicio quiero ver estadísticas sobre cuántas veces ha sido visto mi perfil para evaluar mi alcance en la plataforma. | Benjamin Piratova | Jener Veloza   |
