@@ -1,0 +1,1 @@
+12.Agregar información de contacto en el perfil
