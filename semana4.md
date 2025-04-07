@@ -134,3 +134,37 @@
 |-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Editar el perfil en cualquier momento** | Como proveedor de servicio quiero poder editar mi perfil en cualquier momento para mantener mi información siempre actualizada.                          |
 | **Criterios de aceptación**             | - **Comprobar** que el proveedor puede acceder a una sección de edición del perfil desde su cuenta.<br> - **Verificar** que se pueden modificar todos los campos del perfil (nombre, categoría, descripción, etc.).<br> - **Demostrar** que los cambios se guardan correctamente y se actualizan en el perfil público. |
+
+17. Indicar disponibilidad en el perfil
+
+| Elemento                   | Descripción                                                                                                                                   |
+|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| Indicar disponibilidad     | Como proveedor de servicio quiero poder indicar mi disponibilidad en mi perfil para que los clientes sepan cuándo pueden contactarme.        |
+| Criterios de aceptación    | - **Comprobar** que el proveedor puede seleccionar días y franjas horarias disponibles. <br> - **Demostrar** que los clientes pueden ver claramente la disponibilidad. <br> - **Verificar** que el sistema no permite activar el perfil si no hay disponibilidad configurada. <br> - **Dado que** el proveedor habilita la opción de disponibilidad, **cuando** la guarda, **entonces** esta se muestra correctamente en su perfil. |
+
+---
+
+18. Agregar palabras clave al perfil
+
+| Elemento                  | Descripción                                                                                                                                                          |
+|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Palabras clave en perfil  | Como proveedor de servicio quiero que mi perfil tenga palabras clave relacionadas con mis servicios para que los clientes puedan encontrarme con búsquedas específicas. |
+| Criterios de aceptación   | - **Comprobar** que el proveedor puede agregar hasta 10 palabras clave. <br> - **Demostrar** que el sistema sugiere palabras clave relacionadas. <br> - **Verificar** que los resultados de búsqueda reflejan los términos clave ingresados. <br> - **Dado que** el proveedor ha ingresado palabras clave, **cuando** un cliente realiza una búsqueda, **entonces** su perfil aparece si coincide con las palabras. |
+
+---
+
+19. Desactivar temporalmente el perfil
+
+| Elemento                        | Descripción                                                                                                                                          |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Desactivar perfil temporalmente | Como proveedor de servicio quiero poder desactivar temporalmente mi perfil si no estoy disponible para evitar recibir contactos en esos momentos.     |
+| Criterios de aceptación         | - **Comprobar** que el proveedor puede activar y desactivar el perfil manualmente. <br> - **Demostrar** que un perfil desactivado no aparece en búsquedas. <br> - **Verificar** que al reactivar el perfil, toda la información se mantiene. <br> - **Dado que** el perfil fue desactivado, **cuando** se reactive, **entonces** se restaurará sin pérdida de datos. |
+
+---
+
+20. Ver estadísticas de visualizaciones del perfil
+
+| Elemento                 | Descripción                                                                                                                                      |
+|--------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Estadísticas del perfil  | Como proveedor de servicio quiero ver estadísticas sobre cuántas veces ha sido visto mi perfil para evaluar mi alcance en la plataforma.         |
+| Criterios de aceptación  | - **Comprobar** que el proveedor puede ver las visualizaciones por día, semana y mes. <br> - **Demostrar** que las estadísticas incluyen gráficos. <br> - **Verificar** que los datos son actualizados en tiempo real. <br> - **Dado que** el proveedor accede a la sección de estadísticas, **cuando** revisa las métricas, **entonces** la información es precisa y clara. |
