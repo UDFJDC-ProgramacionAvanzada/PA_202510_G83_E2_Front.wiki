@@ -1,0 +1,1 @@
+[Mockups Jener Esteban Veloza Monroy ](https://www.figma.com/design/LZSRH3KpoKXUtbKS38QJkc/Untitled?node-id=0-1&m=dev&t=ym14LdJzqmLJ0leL-1)
